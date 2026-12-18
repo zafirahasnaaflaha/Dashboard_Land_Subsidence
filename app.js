@@ -522,7 +522,7 @@ const OVERLAY_LAYERS = [
     { 
         id: 'density', 
         name: 'Density', 
-        url: 'data/DensityDesa.tif', 
+        url: 'data/DensitasDesa.tif', 
         ramp: RAMP_DENSITY,
         pane: 'densityPane'
     },
